@@ -13,6 +13,9 @@ export const site: SiteConfig = {
     colors: { accent: "#7f9c82" },
   },
 
+  logo: "/images/logo.jpg",
+  showNameWithLogo: false,
+
   hero: {
     eyebrow: "Custom cakes in Markham",
     headline: "Thoughtfully designed custom cakes",
